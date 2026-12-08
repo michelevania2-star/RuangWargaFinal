@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "998763198012",
+    "project_id": "ruangwargafinal",
+    "storage_bucket": "ruangwargafinal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998763198012:android:85da0d1882e02c8a527539",
+        "android_client_info": {
+          "package_name": "com.finalproject.ruangwargafinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAQd9RiZBJzOAthzZv9ByKLZ9BIRpJ5Pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
